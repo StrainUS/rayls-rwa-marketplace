@@ -1,0 +1,44 @@
+{
+  "name": "RWA Receipt Token #101",
+  "description": "Fractional ownership of a BBB+ Corporate Bond tokenized on Rayls Privacy Node. AI-certified by Claude Sonnet. ZK-attested via Pedersen commitment.",
+  "image": "https://raw.githubusercontent.com/StrainUS/rayls-rwa-marketplace/main/metadata/images/token.svg",
+  "external_url": "https://github.com/StrainUS/rayls-rwa-marketplace",
+  "attributes": [
+    {
+      "trait_type": "Asset Type",
+      "value": "CORPORATE_BOND"
+    },
+    {
+      "trait_type": "Rating",
+      "value": "BBB+"
+    },
+    {
+      "trait_type": "Jurisdiction",
+      "value": "FR"
+    },
+    {
+      "trait_type": "Value Range",
+      "value": "100k-200k EUR"
+    },
+    {
+      "trait_type": "AI Certified",
+      "value": "true"
+    },
+    {
+      "trait_type": "KYC Level",
+      "value": "2"
+    },
+    {
+      "trait_type": "Regulatory Framework",
+      "value": "MiCA / AMF"
+    },
+    {
+      "trait_type": "Network",
+      "value": "Rayls Testnet"
+    },
+    {
+      "trait_type": "Issuer Tier",
+      "value": "INSTITUTIONAL"
+    }
+  ]
+}
