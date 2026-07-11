@@ -8,7 +8,7 @@
 - **Vulnerabilities:** report via [GitHub Security Advisories](https://docs.github.com/en/code-security/security-advisories/about-github-security-advisories) for this repository. **Do not** post exploit write-ups, live keys, or production data in public issues.
 - **Credentials:** never commit private keys, seed phrases, or API keys. Use environment variables and keep `.env` out of git (see `.gitignore`). Public testnet RPC URLs and published contract addresses are **not** authentication secrets.
 
-See also [`PUBLIC_REPOSITORY.md`](./PUBLIC_REPOSITORY.md) for what belongs in a public repo vs private operations.
+See the *"What's intentionally not here"* section of the [README](../README.md) for what belongs in this public repo versus the private core.
 
 ---
 
@@ -26,6 +26,17 @@ High-level controls in the Solidity layer include:
 | Custom errors | Clear, gas-efficient reverts |
 
 This is a **non-exhaustive** summary for integrators. It is **not** a certificate of security.
+
+---
+
+## Dependency auditing
+
+Dependencies are audited in CI on every push and pull request:
+
+- **Production dependencies are audited as a blocking check** — `npm audit --omit=dev --audit-level=high` must pass. There are currently **no HIGH vulnerabilities in the production dependencies** (the only runtime dependency is OpenZeppelin Contracts).
+- The **full dependency tree is also audited as an informational, non-blocking check** — `npm audit --audit-level=high`. Its output is shown in full and is never suppressed.
+- The HIGH advisories currently reported by the full audit are all in **transitive development dependencies of the Hardhat toolchain** (e.g. `ws`, `undici`, `lodash`, `serialize-javascript`, `tmp`). These are build/test tooling and are **not shipped or deployed with the contracts**.
+- Clearing them at the source requires a **major Hardhat/toolbox upgrade**. That migration is intentionally deferred to a **separate lot**, with non-regression tests, rather than forced here.
 
 ---
 

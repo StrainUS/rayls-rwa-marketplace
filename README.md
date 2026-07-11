@@ -1,5 +1,9 @@
 # Rayls RWA Marketplace — Privacy-Preserving Tokenization
 
+[![CI](https://github.com/StrainUS/rayls-rwa-marketplace/actions/workflows/ci.yml/badge.svg)](https://github.com/StrainUS/rayls-rwa-marketplace/actions/workflows/ci.yml)
+[![Node.js 20+](https://img.shields.io/badge/Node.js-20%2B-3c873a?logo=node.js&logoColor=white)](https://nodejs.org)
+[![License: Proprietary](https://img.shields.io/badge/license-Proprietary-b30000)](LICENSE)
+
 **A reference implementation of confidential Real-World-Asset (RWA) tokenization** on a
 privacy node, bridged to a public L1 marketplace, with AI-assisted compliance and
 hash-commitment attestations.
@@ -8,6 +12,19 @@ hash-commitment attestations.
 > (EthCC Cannes 2026 lineage). It is **not** production-ready and **not** audited by a third
 > party. A formal smart-contract audit and legal/compliance sign-off are required before any
 > mainnet or institutional use. See [`docs/AUDIT_STATUS.md`](docs/AUDIT_STATUS.md).
+
+---
+
+## Verification at a glance
+
+```bash
+npm ci
+npm run compile
+npm test
+```
+
+Run these locally to reproduce the build and the contract test suite. Confirm the actual
+outcome from your own run — this README does not hard-code a passing-test count.
 
 ---
 
